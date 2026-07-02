@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS money_tracker;
+USE money_tracker;
+
+CREATE TABLE IF NOT EXISTS transaksi (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  judul VARCHAR(255) NOT NULL,
+  kategori VARCHAR(100) NOT NULL,
+  jumlah DOUBLE NOT NULL,
+  tipe VARCHAR(20) NOT NULL,
+  tanggal DATETIME NOT NULL
+);

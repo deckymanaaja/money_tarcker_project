@@ -1,0 +1,33 @@
+# =========================
+# Flutter
+# =========================
+
+money_tracker/.dart_tool/
+money_tracker/build/
+money_tracker/.packages
+money_tracker/.flutter-plugins
+money_tracker/.flutter-plugins-dependencies
+
+# IDE
+money_tracker/.idea/
+money_tracker/.vscode/
+
+# Android
+money_tracker/android/.gradle/
+money_tracker/android/app/build/
+
+# iOS
+money_tracker/ios/Pods/
+
+# =========================
+# PHP
+# =========================
+
+money_tracker_api/vendor/
+
+# =========================
+# Sistem Operasi
+# =========================
+
+.DS_Store
+Thumbs.db
